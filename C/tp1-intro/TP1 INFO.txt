@@ -1,0 +1,17 @@
+TP1 INFO
+
+gcc bonjour.c -o bonjour : compile bonjour.c et crée un executable bonjour
+
+./bonjour : execute bonjour
+
+cd ..
+
+flags à connaitre : gc
+gcc -Wall -Wextra -Wvla -std=c99 -Wpedantic -g -fsanitize=address,undefined,leak
+
+
+Emacs commands : 
+
+Control x Control f : crée fichier
+Control x control s : sauvegarde
+Control g : sort du mode controle x

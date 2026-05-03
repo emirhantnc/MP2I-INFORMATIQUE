@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main(void){
+
+int n = O;
+scanf("%d", &n);
+
+for(int i =0 ; i<n; i=i+1){
+
+	for (int j =0 ; j<n; j = j+1){
+	
+	printf("*");
+	}
+}
+
+
+return 0;
+}
