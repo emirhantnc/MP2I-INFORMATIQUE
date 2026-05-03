@@ -1,0 +1,21 @@
+(*COURS N3*)
+
+
+let rec insert x lis =
+  match lis with
+  | [] -> [x]
+  | y::lis2 ->
+     if x <= y then x::lis
+     else y :: insert x lis2
+
+let p = insert 3 [4;8;9;10]
+
+let rec isort lis =
+  match lis with
+  | [] -> []
+  | x::lis2 ->  insert x (isort lis2)
+
+let rec extract_min lis =
+  match lis with
+  | [] -> ,[]
+  |
