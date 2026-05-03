@@ -1,0 +1,59 @@
+#include <stdio.h>
+#include <stdbool.h>
+
+bool prime(int n){
+
+    for(int i = 2; i< n ; i= i+1){
+
+	if(n%i == 0){
+	    return false;
+	}
+
+	
+    }
+    return true;
+    
+    
+}
+
+
+int nb_primes(int n){
+
+    int a= 0;
+
+    for(int i = 2; i <= n ; i= i+1){
+
+	if (prime(i) == true) {
+	    a+=1;
+	}
+    }
+
+    return a;
+}
+
+int erathostene(bool t[] , int n) {
+
+
+    
+    
+    for(int i = 0 ; i<=n ; i+=1 ){
+
+	t[i] = true;
+    }
+
+    for(int i =
+    
+ 
+}
+
+int main(void){
+
+ 
+    printf("%d",nb_primes(10));
+    
+
+    
+    return 0;
+}
+
+

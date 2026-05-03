@@ -1,0 +1,70 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+
+
+
+void show (double *t, int n){
+    printf("\n");
+    printf("[");
+    for (int i = 0 ; i < n ; i++){
+	if (i > 0 ){
+	    printf(",");
+	}
+	printf("%f", t[i]);
+	
+    }
+    printf("]");
+}
+void swap(double *t, int i , int j){
+
+    double temp = t[i];
+
+    t[i] = t[j];
+    t[j] = temp;
+    
+}
+
+int pivot(double* t, int a , int b){
+
+    return t[(a+b)/2];
+    
+}
+
+
+
+int partition (double *t,int a ,int b){
+
+    int piv = pivot(t,a,b);
+    printf("%d\n", piv);
+    swap (t,piv,a);
+    int s = a+1;
+    
+    for (int i = a+1; i<b; i+=1){
+	if (t[i] < t[a]){
+	    swap (t, i ,s );
+	    s+=1;
+	    
+	    
+	}
+	
+	
+    }
+    
+    swap(t,s-1,a);
+    return s-1;
+}
+
+
+int main(void)
+	      {
+		  double t[6] = {5,1,4,8,4,2};
+		  show(t,6);
+
+		  partition(t,0,5);
+		  
+		  show(t,6);
+
+ return 0;
+    
+}

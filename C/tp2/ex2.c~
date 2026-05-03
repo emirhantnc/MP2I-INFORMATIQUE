@@ -1,0 +1,30 @@
+<include stdio.h>
+
+
+int search(int v , int a[], int n){
+
+    int indice = -1;
+    for(i = 0 ; i < n ; i= i +1){
+
+	if(a[i] ==v && indice == -1 ){
+
+	    indice = i;
+	} 
+    }
+    return indice;
+
+    
+ }
+
+
+int main(void){
+
+    int t[5] = {1,6,2,5,2};
+
+    
+    printf("%d",search (2,t,5 
+
+
+    
+    return 0;
+ }

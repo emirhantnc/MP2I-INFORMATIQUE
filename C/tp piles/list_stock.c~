@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+
+struct cell_s{
+    int elt;
+    struct cell_s *next;
+
+};
+
+typedef struct cell_s cell;
+
+struct stock_s {
+
+    cell* first;
+};
+
+
+    
+
